@@ -12,16 +12,22 @@ The application aims to help users improve their productivity, build consistent 
 - **Achievement System:** Earn badges to encourage consistency.
 - **Dark & Light Mode:** Switch between display themes.
 
-## Technologies Used
+## Technical Contributions
 
-- PHP
-- MariaDB
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
-- Chart.js
-- Laragon
+As the developer of Striver, I worked on the design and implementation of the application's core functionality, including:
+
+- **Backend Development:** Developed server-side functionality using PHP to handle application logic and user interactions.
+- **Database Development:** Designed and implemented a MariaDB database to store and manage user, task and habit information.
+- **User Authentication:** Implemented user registration and login functionality.
+- **Task Management:** Developed CRUD functionality allowing users to create, edit, delete and prioritise tasks.
+- **Habit Tracking:** Implemented habit tracking functionality with progress monitoring and streak counters.
+- **Data Visualisation:** Integrated Chart.js to display productivity data through interactive charts.
+- **Frontend Development:** Built the user interface using HTML, CSS, JavaScript and Bootstrap.
+- **User Experience:** Implemented dark and light themes to improve usability and personalisation.
+
+## Skills Demonstrated
+
+PHP | SQL | MariaDB | JavaScript | HTML | CSS | Bootstrap | Chart.js | Laragon | Git | Full-Stack Development
 
 ## Installation & Setup
 
