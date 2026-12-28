@@ -62,4 +62,4 @@ To explore how integrating task management, habit tracking and visual productivi
 
 ## Author
 
-Developed by a BSc Computer Science student at De Montfort University as a final-year project.
+Developed by **Raheemah**.
