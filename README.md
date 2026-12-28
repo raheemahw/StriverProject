@@ -37,6 +37,23 @@ The application aims to help users improve their productivity, build consistent 
 
 To explore how integrating task management, habit tracking and visual productivity analytics within a web application can support consistent habit formation and improve overall productivity.
 
+## Screenshots
+
+### Login Page
+![Striver Login](Screenshots/login.png)
+
+### Dashboard
+![Striver Dashboard](Screenshots/dashboard.png)
+
+### Task Management
+![Striver Tasks](Screenshots/tasks.png)
+
+### Habit Tracking
+![Striver Habits](Screenshots/habits.png)
+
+### Productivity Analytics
+![Striver Analytics](Screenshots/analytics.png)
+
 ## Author
 
 Developed by a BSc Computer Science student at De Montfort University as a final-year project.
